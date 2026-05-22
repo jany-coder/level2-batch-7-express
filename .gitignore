@@ -1,0 +1,41 @@
+# Node
+node_modules/
+
+# Build outputs
+dist/
+build/
+out/
+
+# TypeScript
+*.tsbuildinfo
+lib/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Env files
+.env
+.env.local
+.env.*.local
+
+# Coverage
+coverage/
+.nyc_output/
+
+# OS & editors
+.DS_Store
+.vscode/
+.idea/
+
+# Caches
+.cache/
+.parcel-cache/
+
+# Misc
+*.tgz
+.pnp.cjs
+.pnp.js
